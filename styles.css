@@ -29,7 +29,7 @@ body {
 
 /* Header Styles */
 .header {
-    background: white;
+    background: rgb(255, 255, 255);
     border-bottom: 1px solid #e5e7eb;
     border-radius: 0.5rem 0.5rem 0 0;
 }
@@ -45,7 +45,7 @@ body {
     align-items: center;
     justify-content: space-between;
     padding: 1rem 0;
-    border-bottom: 1px solid #f3f4f6;
+    border-bottom: 1px solid #f6f3f6;
     gap: 1rem;
 }
 
@@ -138,7 +138,8 @@ body {
     margin-bottom: 0.2rem;
     padding: 0.2rem;
     position: relative;
-    overflow-x: auto;
+    overflow-x: visible;
+   
     background: rgb(122, 136, 168);
 }
 
@@ -150,6 +151,7 @@ body {
     list-style: none;
     font-size: 0.75rem;
 }
+
 
 .nav-list a,
 .nav-btn {
@@ -167,6 +169,7 @@ body {
 }
 
 
+
 .nav-list a:hover,
 .nav-btn:hover {
     color: #b91c1c;
@@ -179,6 +182,8 @@ body {
 
 .nav-item-dropdown {
     position: relative;
+
+
   
 }
 
@@ -190,12 +195,12 @@ body {
     top: 100%;
     left: 0;
     margin-top: 0.5rem;
-    background: white;
+    background: rgb(248, 157, 157);
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
     border-radius: 0.5rem;
-    padding: 0.5rem 0;
     width: 14rem;
     z-index: 100;
+    border: 10px solid rgb(255, 255, 255);
     
 }
 
@@ -211,6 +216,7 @@ body {
     font-size: 0.875rem;
     color: #374151;
     text-decoration: none;
+    border: 2px solid black;
 }
 
 .dropdown-menu a:hover {
