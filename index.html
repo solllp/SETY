@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secretaria de Economía y Trabajo deYucatán</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+      
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <!-- Top bar with logo and utility links -->
+                <div class="top-bar">
+                    <div class="logo-section">
+                        <div class="logo">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="45" fill="#8B4513" opacity="0.3"/>
+                                <circle cx="50" cy="50" r="30" fill="#A0522D"/>
+                                <path d="M 50 20 L 60 40 L 40 40 Z" fill="#D4AF37"/>
+                                <path d="M 50 80 L 60 60 L 40 60 Z" fill="#D4AF37"/>
+                                <path d="M 20 50 L 40 60 L 40 40 Z" fill="#D4AF37"/>
+                                <path d="M 80 50 L 60 60 L 60 40 Z" fill="#D4AF37"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <p class="subtitle">RENACIMIENTO MAYA</p>
+                            <h1 class="title">YUCATÁN</h1>
+                            <p class="government">GOBIERNO DEL ESTADO | 2024 - 2030</p>
+                        </div>
+                    </div>
+                    <div class="utility-links">
+                        <a href="https://youtube.com" target="_blank">Directorio</a>
+                        <a href="https://youtube.com" target="_blank">Contacto</a>
+                        <button class="language-btn">
+                            <span class="google-icon">G</span>
+                            <span class="lang-text-full">Seleccionar idioma</span>
+                            <span class="lang-text-short">Idioma</span>
+                            <span class="arrow">▼</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Main navigation -->
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="#">Inicio</a></li>
+                        <li><a href="#">Quiénes Somos</a></li>
+
+                        <li class="nav-item-dropdown" data-menu="noticias">
+                            <button class="nav-btn">Noticias <span>▼</span></button>
+                            <div class="dropdown-menu" id="menu-noticias">
+                                <a href="#">Últimas Noticias</a>
+                                <a href="#">Boletines</a>
+                                <a href="#">Comunicados</a>
+                                <a href="#">Eventos</a>
+                                <a href="#">Archivo</a>
+                            </div>
+                        </li>
+
+                        <li class="nav-item-dropdown" data-menu="perfil">
+                            <button class="nav-btn">Perfil de Yucatán <span>▼</span></button>
+                            <div class="dropdown-menu" id="menu-perfil">
+                                <a href="#">Historia</a>
+                                <a href="#">Geografía</a>
+                                <a href="#">Economía</a>
+                                <a href="#">Cultura</a>
+                                <a href="#">Turismo</a>
+                            </div>
+                        </li>
+
+                        <li class="nav-item-dropdown" data-menu="programas">
+                            <button class="nav-btn">Programas <span>▼</span></button>
+                            <div class="dropdown-menu" id="menu-programas">
+                                <a href="#">Programas Sociales</a>
+                                <a href="#">Desarrollo Económico</a>
+                                <a href="#">Educación</a>
+                                <a href="#">Salud</a>
+                                <a href="#">Infraestructura</a>
+                            </div>
+                        </li>
+
+                        <li class="nav-item-dropdown" data-menu="servicios">
+                            <button class="nav-btn">Servicios <span>▼</span></button>
+                            <div class="dropdown-menu" id="menu-servicios">
+                                <a href="#">Trámites</a>
+                                <a href="#">Pagos en Línea</a>
+                                <a href="#">Citas</a>
+                                <a href="#">Consultas</a>
+                                <a href="#">Certificados</a>
+                            </div>
+                        </li>
+
+                        <li class="nav-item-dropdown" data-menu="invierte">
+                            <button class="nav-btn">Invierte en Yucatán <span>▼</span></button>
+                            <div class="dropdown-menu" id="menu-invierte">
+                                <a href="#">Oportunidades</a>
+                                <a href="#">Incentivos</a>
+                                <a href="#">Sectores</a>
+                                <a href="#">Contacto Inversionista</a>
+                                <a href="#">Casos de Éxito</a>
+                            </div>
+                        </li>
+
+                        <li class="nav-item-dropdown" data-menu="transparencia">
+                            <button class="nav-btn">Transparencia <span>▼</span></button>
+                            <div class="dropdown-menu" id="menu-transparencia">
+                                <a href="#">Portal de Transparencia</a>
+                                <a href="#">Datos Abiertos</a>
+                                <a href="#">Presupuesto</a>
+                                <a href="#">Auditorías</a>
+                                <a href="#">Rendición de Cuentas</a>
+                            </div>
+                        </li>
+
+                        <li class="nav-item-dropdown" data-menu="normatividad">
+                            <button class="nav-btn">Normatividad SETY <span>▼</span></button>
+                            <div class="dropdown-menu" id="menu-normatividad">
+                                <a href="#">Leyes</a>
+                                <a href="#">Reglamentos</a>
+                                <a href="#">Lineamientos</a>
+                                <a href="#">Acuerdos</a>
+                                <a href="#">Decretos</a>
+                            </div>
+                        </li>
+
+                        <li class="nav-item-dropdown" data-menu="contactanos">
+                            <button class="nav-btn">Contáctanos <span>▼</span></button>
+                            <div class="dropdown-menu" id="menu-contactanos">
+                                <a href="#">Directorio</a>
+                                <a href="#">Oficinas</a>
+                                <a href="#">Atención Ciudadana</a>
+                                <a href="#">Quejas y Denuncias</a>
+                                <a href="#">Redes Sociales</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-grid">
+                <!-- Left Column -->
+                <div class="news-section">
+                    <article class="news-card featured">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=500&fit=crop"
+                             alt="Evento gubernamental"
+                             class="news-image clickable"
+                             onclick="window.open('https://news.google.com', '_blank')">
+                        <div class="news-content">
+                            <h2>Gobierno de Yucatán realiza importante anuncio sobre programas sociales</h2>
+                            <p>En un evento realizado en la plaza principal, autoridades estatales presentaron nuevas iniciativas que beneficiarán a miles de familias yucatecas.</p>
+                            <div class="news-meta">
+                                <span>📅 27 de Mayo, 2026</span>
+                                <span>👤 Redacción</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <div class="news-grid">
+                        <article class="news-card">
+                            <img src="https://images.unsplash.com/photo-1577495508326-19a1b3cf65b7?w=400&h=250&fit=crop"
+                                 alt="Noticia"
+                                 class="news-image clickable"
+                                 onclick="window.open('https://news.google.com', '_blank')">
+                            <div class="news-content">
+                                <h3>Inversión en infraestructura</h3>
+                                <p>Nuevas obras mejorarán la calidad de vida de los ciudadanos.</p>
+                            </div>
+                        </article>
+
+                        <article class="news-card">
+                            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400&h=250&fit=crop"
+                                 alt="Noticia"
+                                 class="news-image clickable"
+                                 onclick="window.open('https://news.google.com', '_blank')">
+                            <div class="news-content">
+                                <h3>Educación y cultura</h3>
+                                <p>Programas educativos llegan a más comunidades del estado.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="sidebar-card card-blue" onclick="window.open('https://news.google.com', '_blank')">
+                        <div class="card-icon"><span>🏛️</span></div>
+                        <h3>Portal Ciudadano</h3>
+                        <p>Trámites y servicios en línea</p>
+                    </div>
+
+                    <div class="sidebar-card card-yellow" onclick="window.open('https://news.google.com', '_blank')">
+                        <div class="card-icon"><span>📋</span></div>
+                        <h3>Transparencia</h3>
+                        <p>Información pública gubernamental</p>
+                    </div>
+
+                    <div class="sidebar-card card-green" onclick="window.open('https://news.google.com', '_blank')">
+                        <div class="card-icon"><span>📞</span></div>
+                        <h3>Atención Ciudadana</h3>
+                        <p>Contacto y quejas</p>
+                    </div>
+
+                    <div class="sidebar-card card-purple" onclick="window.open('https://news.google.com', '_blank')">
+                        <div class="card-icon"><span>🎯</span></div>
+                        <h3>Programas Sociales</h3>
+                        <p>Apoyos y beneficios</p>
+                    </div>
+
+                    <div class="sidebar-card card-red" onclick="window.open('https://news.google.com', '_blank')">
+                        <div class="card-icon"><span>🚨</span></div>
+                        <h3>Emergencias</h3>
+                        <p>Protección Civil</p>
+                    </div>
+
+                    <div class="sidebar-card card-indigo" onclick="window.open('https://news.google.com', '_blank')">
+                        <div class="card-icon"><span>💼</span></div>
+                        <h3>Empleo</h3>
+                        <p>Bolsa de trabajo</p>
+                    </div>
+
+                    <div class="sidebar-card card-cyan" onclick="window.open('https://news.google.com', '_blank')">
+                        <div class="card-icon"><span>🏥</span></div>
+                        <h3>Salud</h3>
+                        <p>Servicios médicos</p>
+                    </div>
+
+                    <div class="sidebar-card card-amber" onclick="window.open('https://news.google.com', '_blank')">
+                        <div class="card-icon"><span>🌾</span></div>
+                        <h3>Agricultura</h3>
+                        <p>Apoyos al campo</p>
+                    </div>
+
+                    <div class="sidebar-card card-rose" onclick="window.open('https://news.google.com', '_blank')">
+                        <div class="card-icon"><span>🎓</span></div>
+                        <h3>Becas</h3>
+                        <p>Apoyo estudiantil</p>
+                    </div>
+                </aside>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-seal">
+                        <svg viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="35" fill="#FFFFFF" opacity="0.2"/>
+                            <path d="M 40 15 L 50 25 L 40 35 L 30 25 Z" fill="#FFFFFF" opacity="0.4"/>
+                            <circle cx="40" cy="45" r="15" fill="#FFFFFF" opacity="0.3"/>
+                            <rect x="35" y="55" width="10" height="15" fill="#FFFFFF" opacity="0.4"/>
+                        </svg>
+                    </div>
+                    <div class="footer-info">
+                        <h3>Secretaría de Economía y Trabajo</h3>
+                        <p>Dirección: Calle 59 No. 514 entre 62 y 64, Centro Histórico,</p>
+                        <p>Mérida, Yucatán, México</p>
+                        <p>Teléfono: (999) 930 3730</p>
+                        <p>Gobierno del Estado de Yucatán 2024-2030, México</p>
+                    </div>
+                </div>
+                <div class="footer-right">
+                    <a href="#">Ver mapa del sitio</a>
+                    <span>▼</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
