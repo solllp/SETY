@@ -559,3 +559,9 @@ body {
 }
 
 /* Fin de los estilos responsive */
+
+
+.twitter-timeline{
+    width: 100% !important;
+}
+

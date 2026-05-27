@@ -8,9 +8,11 @@
     <script src="script.js"></script>
 </head>
 <body>
-      
-<!-- Contenedor principal -->
-    <div class="container">
+   <script async defer crossorigin="anonymous"
+        src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v19.0">
+   </script>      
+        <!-- Contenedor principal -->
+        <div class="container">
 
 
         <!-- Cabecera -->
@@ -41,6 +43,7 @@
 
                 <!-- Bar nav con menu plegable -->
                 <nav class="main-nav">
+                    <!-- lista de navegación -->
                     <ul class="nav-list">
                         <li><a href="#">Inicio</a></li>
                         <li><a href="#">Quiénes Somos</a></li>
@@ -133,6 +136,7 @@
                             </div>
                         </li>
                     </ul>
+                    <!-- lista de navegación -->                    
                 </nav>
                 <!-- Fin del Bar nav con menu plegable -->
 
@@ -172,26 +176,38 @@
 
                     <!--  Div contenedor de tarjetas secundarias  -->
                     <div class="news-grid">
+
+
+                        
+
+                        <!-- Tarjeta Twitter -->
                         <article class="news-card">
-                            <img src="https://images.unsplash.com/photo-1577495508326-19a1b3cf65b7?w=400&h=250&fit=crop"
-                                 alt="Noticia"
-                                 class="news-image clickable"
-                                 onclick="window.open('https://news.google.com', '_blank')">
+                            <a class="twitter-timeline"
+                           
+                            data-height="700"
+                            data-theme="light"
+                            href="https://x.com/SETYYucatan">
+                            Tweets by SETYYucatan
+                            </a>
+
+                            <script async
+                                    src="https://platform.twitter.com/widgets.js"
+                                    charset="utf-8">
+                            </script>
+
                             <div class="news-content">
                                 <h3>Inversión en infraestructura</h3>
                                 <p>Nuevas obras mejorarán la calidad de vida de los ciudadanos.</p>
                             </div>
                         </article>
+                        <!--  FINAL Tarjeta Twitter  -->
 
 
                         <!--  Tarjeta de facebook  -->
                         <article class="news-card">
                                 <div id="fb-root"></div>
 
-                                <script async defer crossorigin="anonymous"
-                                src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v19.0">
-                                </script>
-
+                                
                                 <!-- EMBED -->
                                 <div class="fb-page"
                                     data-href="https://www.facebook.com/SETY.YUC"
@@ -319,7 +335,7 @@
         <!-- Fin del Footer -->
     </div>
 <!-- Fin del Contenedor principal -->
- 
+
 
 </body>
 </html>
